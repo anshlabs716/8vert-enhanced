@@ -1,3 +1,0 @@
-# Calculations
-
-Supported calculations.

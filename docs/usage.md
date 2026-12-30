@@ -1,3 +1,0 @@
-# Usage
-
-Using the application.
